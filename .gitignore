@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.wrangler/
+tsconfig.tsbuildinfo
+
+# Environment files (keep the example file)
+.env
+.env.*
+!.env.example
+
+# Personal data: never commit your own watchlist backups
+cinequeue-backup*.json
+cinequeue-damaged*.json
+cinequeue-raw*.json
+movie-list.pdf
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
