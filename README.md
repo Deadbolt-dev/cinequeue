@@ -95,25 +95,6 @@ Full details: [docs/FEATURES.md](docs/FEATURES.md)
 
 More detail: [docs/TECH_STACK.md](docs/TECH_STACK.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Getting started
-
-You need [Node.js](https://nodejs.org/) 18 or newer.
-
-```bash
-git clone https://github.com/Deadbolt-dev/cinequeue.git
-cd cinequeue
-npm install
-npm run dev
-```
-
-Open the address shown in the terminal (usually `http://localhost:5173`).
-
-| Command | What it does |
-|---|---|
-| `npm run dev` | Starts the development server |
-| `npm run build` | Type-checks and builds the site into `dist/` |
-| `npm run preview` | Serves the built site locally |
-
 ## Deploy to Cloudflare Pages
 
 1. Push the repository to GitHub.
