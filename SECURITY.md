@@ -32,6 +32,12 @@ If the Security tab is not available, send a direct message on [Instagram @deadb
 - Credit in the release notes if you want it. Tell us how you would like to be named.
 - This is a personal open-source project run by one person, so please be patient.
 
+## Security & Performance
+
+CineQueue is regularly tested with HTTP Observatory, PageSpeed Insights, SSL Labs, VirusTotal, Sucuri SiteCheck, and SecurityHeaders.
+
+For full scores, test results, and extra security checks, see the [CineQueue Security & Performance Report](https://github.com/Deadbolt-dev/cinequeue/blob/main/CineQueue%20Security%20%26%20Performance%20Report.md).
+
 ## Scope
 
 **In scope**
